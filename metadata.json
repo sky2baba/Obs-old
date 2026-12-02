@@ -1,0 +1,6 @@
+{
+  "name": "OBS Studio",
+  "description": "Mobile live broadcast studio for managing scenes, sources, instant stream link preview, and multi-platform RTMP/RTMPS live streaming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

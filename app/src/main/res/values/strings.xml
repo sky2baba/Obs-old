@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">OBS Studio</string>
+    <string name="brand_title">OBS Studio</string>
+    <string name="brand_subtitle">Android</string>
+    <string name="status_live">LIVE</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_connecting">Connecting...</string>
+    <string name="status_reconnecting">Reconnecting...</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_error">Stream Error</string>
+    <string name="panel_scenes">Scenes</string>
+    <string name="panel_sources">Sources</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_stream">Stream</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_start_stream">Start Stream</string>
+    <string name="action_stop_stream">Stop Stream</string>
+    <string name="action_save">Save</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_obs_logo">OBS Studio logo</string>
+    <string name="cd_add_scene">Add new scene</string>
+    <string name="cd_add_source">Add new source</string>
+    <string name="cd_toggle_visibility">Toggle visibility</string>
+    <string name="cd_toggle_lock">Toggle source lock</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_toggle_stream_key">Toggle stream key visibility</string>
+    <string name="cd_mute_audio">Toggle audio mute</string>
+    <string name="scene_on_air">ON AIR</string>
+    <string name="scene_audio_source">Audio source</string>
+    <string name="please_wait">Please wait</string>
+    <string name="link_video_label">Link Video</string>
+    <string name="scan_qr_code">Scan QR</string>
+    <string name="pick_the_video">Pick the video</string>
+    <string name="open_in_browser">Open in browser</string>
+</resources>
